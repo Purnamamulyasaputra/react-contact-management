@@ -1,0 +1,147 @@
+POST http://localhost:3000/api/users
+Content-Type: application/json
+Accept: application/json
+
+{
+  "username" : "khannedy",
+  "password" : "rahasia",
+  "name" : "Eko Kurniawan"
+}
+
+###
+
+POST http://localhost:3000/api/users/login
+Content-Type: application/json
+Accept: application/json
+
+{
+  "username" : "Purnama",
+  "password" : "12345678"
+}
+
+###
+
+GET http://localhost:3000/api/users/current
+Content-Type: application/json
+Accept: application/json
+Authorization: 8c55fa36-572f-4307-9b6b-19c388107d36
+
+###
+
+PATCH http://localhost:3000/api/users/current
+Content-Type: application/json
+Accept: application/json
+Authorization: 8c55fa36-572f-4307-9b6b-19c388107d36
+
+{
+  "name" : "Eko Kurniawan Khannedy"
+}
+
+###
+
+DELETE http://localhost:3000/api/users/logout
+Content-Type: application/json
+Accept: application/json
+Authorization: 8c55fa36-572f-4307-9b6b-19c388107d36
+
+###
+
+POST http://localhost:3000/api/contacts
+Content-Type: application/json
+Accept: application/json
+Authorization: 8c55fa36-572f-4307-9b6b-19c388107d36
+
+{
+  "first_name" : "Joko",
+  "last_name" : "Morro",
+  "email" : "joko@pzn.com",
+  "phone" : "324234234234"
+}
+
+###
+
+GET http://localhost:3000/api/contacts
+Content-Type: application/json
+Accept: application/json
+Authorization: 8c55fa36-572f-4307-9b6b-19c388107d36
+
+###
+
+GET http://localhost:3000/api/contacts/317
+Content-Type: application/json
+Accept: application/json
+Authorization: 8c55fa36-572f-4307-9b6b-19c388107d36
+
+### Update
+
+PUT http://localhost:3000/api/contacts/317
+Content-Type: application/json
+Accept: application/json
+Authorization: 8c55fa36-572f-4307-9b6b-19c388107d36
+
+{
+  "first_name": "Rully",
+  "last_name": "Nugraha",
+  "email": "rully@pzn.com",
+  "phone": "324234234234"
+}
+
+### Delete Contact
+
+DELETE http://localhost:3000/api/contacts/317
+Content-Type: application/json
+Accept: application/json
+Authorization: 8c55fa36-572f-4307-9b6b-19c388107d36
+
+### Create Address
+
+POST http://localhost:3000/api/contacts/316/addresses
+Content-Type: application/json
+Accept: application/json
+Authorization: 8c55fa36-572f-4307-9b6b-19c388107d36
+
+{
+  "street" : "Kantor",
+  "city" : "Jakarta",
+  "province" : "DKI JAKARTA",
+  "country" : "Indonesia",
+  "postal_code" : "324234"
+}
+
+
+### List Addresses
+
+GET http://localhost:3000/api/contacts/316/addresses
+Content-Type: application/json
+Accept: application/json
+Authorization: 8c55fa36-572f-4307-9b6b-19c388107d36
+
+
+### Get Address
+
+GET http://localhost:3000/api/contacts/316/addresses/46
+Content-Type: application/json
+Accept: application/json
+Authorization: 8c55fa36-572f-4307-9b6b-19c388107d36
+
+### Update Address
+
+PUT http://localhost:3000/api/contacts/316/addresses/46
+Content-Type: application/json
+Accept: application/json
+Authorization: 8c55fa36-572f-4307-9b6b-19c388107d36
+
+{
+  "street" : "Kantor Bekerja",
+  "city" : "Bekasi",
+  "province" : "Jawa Barat",
+  "country" : "Indonesia",
+  "postal_code" : "324234"
+}
+
+### Remove Address
+
+DELETE http://localhost:3000/api/contacts/316/addresses/46
+Content-Type: application/json
+Accept: application/json
+Authorization: 8c55fa36-572f-4307-9b6b-19c388107d36
